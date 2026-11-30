@@ -68,5 +68,398 @@
         nav a {
             color: var(--texto);
             font-weight: bold;
-            text-decoration: none*
-
+            text-decoration: none;
+        }
+
+        .links,
+        .acoes {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .links a {
+            color: var(--claro);
+            font-size: 14px;
+        }
+
+        .links a:hover {
+            color: var(--verde);
+        }
+
+        button,
+        .botao {
+            padding: 9px 14px;
+            border: 1px solid var(--borda);
+            border-radius: 8px;
+            background: var(--branco);
+            color: var(--texto);
+            font: inherit;
+            font-weight: bold;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .destaque {
+            padding: 90px 0;
+            background: var(--verde-claro);
+            text-align: center;
+        }
+
+        .destaque h1 {
+            max-width: 800px;
+            margin: 0 auto 18px;
+            font-size: clamp(38px, 7vw, 68px);
+            line-height: 1.1;
+        }
+
+        .destaque p {
+            max-width: 700px;
+            margin: 0 auto 28px;
+            color: var(--claro);
+            font-size: 18px;
+        }
+
+        .botao-principal {
+            display: inline-block;
+            padding: 12px 20px;
+            border-radius: 8px;
+            background: var(--verde);
+            color: #ffffff;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        section {
+            padding: 70px 0;
+        }
+
+        h2 {
+            margin-bottom: 28px;
+            font-size: 32px;
+            text-align: center;
+        }
+
+        .cronica {
+            background: var(--branco);
+        }
+
+        .texto-cronica {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 28px;
+            border: 1px solid var(--borda);
+            border-left: 4px solid var(--verde);
+            border-radius: 12px;
+            background: var(--fundo);
+        }
+
+        .autores-cronica {
+            margin-top: -16px;
+            color: var(--claro);
+            text-align: center;
+        }
+
+        .texto-cronica p {
+            margin: 0 0 16px;
+        }
+
+        .texto-cronica p:last-child {
+            margin-bottom: 0;
+        }
+
+        .moral-cronica {
+            color: var(--verde);
+            font-weight: bold;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .card {
+            padding: 24px;
+            border: 1px solid var(--borda);
+            border-radius: 12px;
+            background: var(--branco);
+        }
+
+        .card h3 {
+            margin-top: 0;
+        }
+
+        .card p {
+            color: var(--claro);
+        }
+
+        .card a {
+            color: var(--verde);
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .tema {
+            background: var(--branco);
+        }
+
+        .conteudo-tema {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .item-tema {
+            padding: 20px;
+            border-left: 4px solid var(--verde);
+        }
+
+        .item-tema h3 {
+            margin-top: 0;
+        }
+
+        .item-tema p {
+            color: var(--claro);
+        }
+
+        footer {
+            padding: 24px 0;
+            border-top: 1px solid var(--borda);
+            color: var(--claro);
+            text-align: center;
+        }
+
+        @media (max-width: 700px) {
+            nav {
+                align-items: flex-start;
+                flex-wrap: wrap;
+                padding: 12px 0;
+            }
+
+            .links {
+                order: 3;
+                width: 100%;
+                justify-content: center;
+            }
+
+            .cards,
+            .conteudo-tema {
+                grid-template-columns: 1fr;
+            }
+
+            .destaque {
+                padding: 65px 0;
+            }
+
+            .texto-cronica {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav class="container" aria-label="Menu principal">
+            <a href="#inicio">Grupo 10</a>
+
+            <div class="links">
+                <a href="#cronica">Crônica</a>
+                <a href="#integrantes">Integrantes</a>
+                <a href="#tema">Tema</a>
+            </div>
+
+            <div class="acoes">
+                <a class="botao" href="en/index.html" lang="en">English</a>
+                <button id="tema" type="button" aria-label="Ativar modo escuro">
+                    🌙
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="destaque" id="inicio">
+            <div class="container">
+                <h1>Educação financeira e fiscal</h1>
+                <p>
+                    Conhecimento para planejar, economizar e tomar decisões
+                    conscientes sobre dinheiro e tributos.
+                </p>
+                <a class="botao-principal" href="#integrantes">
+                    Conhecer o grupo
+                </a>
+            </div>
+        </section>
+
+        <section class="cronica" id="cronica">
+            <div class="container">
+                <h2>Crônica: O dinheiro que desaparecia</h2>
+                <p class="autores-cronica">
+                    Integrantes: Rafael Rossato, Eduardo e Diego.
+                </p>
+
+                <article class="texto-cronica">
+                    <p>
+                        Era uma tarde comum. João tinha acabado de receber sua mesada
+                        e já estava pensando em tudo o que poderia comprar. Passou em
+                        uma loja, comprou um lanche e depois resolveu entrar em outra
+                        para olhar algumas novidades.
+                    </p>
+
+                    <p>— É só um pouquinho, depois eu economizo — pensou ele.</p>
+
+                    <p>
+                        Alguns dias depois, João percebeu que seu dinheiro tinha acabado.
+                        Ficou surpreso, afinal, não lembrava de ter comprado nada tão caro.
+                    </p>
+
+                    <p>Na escola, comentou a situação com seus amigos.</p>
+
+                    <p>— Como você conseguiu gastar tudo tão rápido? — perguntou Pedro.</p>
+
+                    <p>— Nem eu sei! Foram só algumas comprinhas — respondeu João.</p>
+
+                    <p>
+                        Pedro explicou que costumava anotar seus gastos e separar uma
+                        parte do dinheiro para guardar.
+                    </p>
+
+                    <p>
+                        João achou aquilo interessante e decidiu tentar fazer o mesmo.
+                        Começou a anotar tudo o que comprava e percebeu que pequenas
+                        despesas, quando somadas, faziam uma grande diferença.
+                    </p>
+
+                    <p>
+                        Com o passar do tempo, aprendeu a pensar antes de comprar e
+                        a separar dinheiro para seus objetivos.
+                    </p>
+
+                    <p>
+                        No fim, João percebeu que o problema não era ganhar pouco ou
+                        deixar de comprar o que gostava, mas não saber organizar o
+                        próprio dinheiro.
+                    </p>
+
+                    <p>
+                        Às vezes, a gente só percebe o valor do dinheiro quando ele
+                        acaba. E talvez a melhor hora para aprender a cuidar dele seja
+                        antes disso.
+                    </p>
+
+                    <p class="moral-cronica">
+                        Moral da história: Educação financeira não significa deixar de
+                        aproveitar a vida, mas aprender a fazer escolhas melhores com
+                        o dinheiro.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section id="integrantes">
+            <div class="container">
+                <h2>Integrantes</h2>
+
+                <div class="cards">
+                    <article class="card">
+                        <h3>Rafael Rossato</h3>
+                        <p>
+                            Residente em São José das Palmeiras,
+                            bairro Centro.
+                        </p>
+                        <a href="rafa.html">
+                            Ver página pessoal →
+                        </a>
+                    </article>
+
+                    <article class="card">
+                        <h3>Diego Nunes Ribeiro De Paulo</h3>
+                        <p>
+                            Residente em Manaus,
+                            bairro Adrianópolis.
+                        </p>
+                        <a href="diego.html">
+                            Ver página pessoal →
+                        </a>
+                    </article>
+
+                    <article class="card">
+                        <h3>Eduardo Piesson Beppler</h3>
+                        <p>
+                            Residente em Toledo,
+                            bairro Jardim Coopagro.
+                        </p>
+                        <a href="eduar.html">
+                            Ver página pessoal →
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="tema" id="tema">
+            <div class="container">
+                <h2>Sobre o tema</h2>
+
+                <div class="conteudo-tema">
+                    <article class="item-tema">
+                        <h3>O que é</h3>
+                        <p>
+                            Educação financeira é aprender a planejar gastos,
+                            controlar receitas, economizar e evitar dívidas.
+                        </p>
+                    </article>
+
+                    <article class="item-tema">
+                        <h3>Objetivo</h3>
+                        <p>
+                            Desenvolver hábitos financeiros responsáveis
+                            e relacionar o tema à vida da comunidade.
+                        </p>
+                    </article>
+
+                    <article class="item-tema">
+                        <h3>Educação fiscal</h3>
+                        <p>
+                            É compreender impostos, tributos, notas fiscais
+                            e o uso dos recursos públicos.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            Grupo 10 — Projeto Integrador IFPR 2026
+        </div>
+    </footer>
+
+    <script>
+        const botaoTema = document.getElementById("tema");
+        const raiz = document.documentElement;
+
+        botaoTema.addEventListener("click", function () {
+            const escuro = raiz.dataset.tema === "escuro";
+            raiz.dataset.tema = escuro ? "claro" : "escuro";
+            botaoTema.textContent = escuro ? "🌙" : "☀️";
+            botaoTema.setAttribute(
+                "aria-label",
+                escuro ? "Ativar modo escuro" : "Ativar modo claro"
+            );
+            localStorage.setItem("tema", escuro ? "claro" : "escuro");
+        });
+
+        const temaSalvo = localStorage.getItem("tema");
+
+        if (temaSalvo === "escuro") {
+            raiz.dataset.tema = "escuro";
+            botaoTema.textContent = "☀️";
+            botaoTema.setAttribute("aria-label", "Ativar modo claro");
+        }
+    </script>
+</body>
+</html>
