@@ -26,8 +26,13 @@
             --borda: #3b4e42;
         }
 
-        * { box-sizing: border-box; }
-        html { scroll-behavior: smooth; }
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
 
         body {
             margin: 0;
@@ -102,12 +107,347 @@
             line-height: 1.1;
         }
 
-        .subtitulo { color: var(--suave); }
-        main { padding-bottom: 55px; }
+        .subtitulo {
+            color: var(--suave);
+        }
+
+        main {
+            padding-bottom: 55px;
+        }
 
         article,
         .midia {
             margin: 18px 0;
             padding: 24px;
-            border: 1px solid var*
-
+            border: 1px solid var(--borda);
+            border-radius: 14px;
+            background: var(--cartao);
+        }
+
+        article h2,
+        article h3 {
+            color: var(--principal);
+        }
+
+        article h2 {
+            margin-top: 0;
+        }
+
+        article h3 {
+            margin: 26px 0 8px;
+            padding-bottom: 6px;
+            border-bottom: 2px solid var(--claro);
+        }
+
+        .galeria-fotos {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 16px;
+        }
+
+        .galeria-fotos img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .local {
+            display: inline-block;
+            margin-bottom: 10px;
+            padding: 6px 12px;
+            border-radius: 20px;
+            background: var(--claro);
+            color: var(--principal);
+            font-weight: bold;
+        }
+
+        .cards-tematicos {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+
+        .cards-tematicos div {
+            padding: 16px;
+            border: 1px solid var(--borda);
+            border-radius: 10px;
+            background: var(--fundo);
+        }
+
+        .cards-tematicos strong,
+        article a {
+            color: var(--principal);
+        }
+
+        .cards-tematicos p {
+            margin: 5px 0 0;
+            color: var(--suave);
+        }
+
+        footer {
+            padding: 22px 0;
+            border-top: 1px solid var(--borda);
+            color: var(--suave);
+            text-align: center;
+        }
+
+        @media (max-width: 700px) {
+            nav {
+                align-items: flex-start;
+                flex-direction: column;
+                padding: 12px 0;
+            }
+
+            .controles {
+                width: 100%;
+            }
+
+            .galeria-fotos,
+            .cards-tematicos {
+                grid-template-columns: 1fr;
+            }
+
+            .galeria-fotos img {
+                height: 260px;
+            }
+
+            article,
+            .midia {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav class="container" aria-label="Page navigation">
+            <a href="../index.html">← Back to the project</a>
+
+            <div class="controles">
+                <a class="botao" href="../rafa.html" lang="pt-BR">
+                    Português
+                </a>
+
+                <button id="botao-tema" type="button"
+                        aria-label="Enable dark mode">
+                    🌙
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <section class="apresentacao container">
+        <div class="marcador">Group 10 Member</div>
+        <h1>Rafael Rossato</h1>
+        <p class="subtitulo">
+            Financial education in São José das Palmeiras
+        </p>
+    </section>
+
+    <article class="midia container">
+        <h2>Photos</h2>
+
+        <div class="galeria-fotos">
+            <img src="../v2_0002f41d-3ac6-479c-b8ba-b1ffc5a770c2.jpg"
+                 alt="Rafael Rossato">
+
+            <img src="../images (27).jpeg"
+                 alt="Landscape of São José das Palmeiras">
+        </div>
+    </article>
+
+    <main class="container">
+        <article>
+            <span class="local">
+                Centro neighborhood — São José das Palmeiras — Paraná, Brazil
+            </span>
+
+            <h2>Financial education in São José das Palmeiras</h2>
+
+            <h3>1. Introduction</h3>
+            <p>
+                Financial education helps people manage expenses, save money,
+                plan for the future, and avoid waste. In São José das Palmeiras,
+                this knowledge can benefit families, workers, small businesses,
+                and rural producers.
+            </p>
+
+            <h3>2. About the municipality</h3>
+            <p>
+                São José das Palmeiras is located in western Paraná. According
+                to the 2022 Brazilian Census conducted by IBGE, the municipality
+                has <strong>3,957 inhabitants</strong>.
+            </p>
+            <p>
+                Its economy is connected to livestock farming, agriculture,
+                commerce, and services.
+            </p>
+
+            <h3>3. Research question</h3>
+            <p>
+                How can financial education improve residents' quality of life
+                and strengthen the municipality's economic development?
+            </p>
+
+            <h3>4. Objectives</h3>
+            <ul>
+                <li>Understand the importance of financial education.</li>
+                <li>Encourage financial planning.</li>
+                <li>Teach people how to save and avoid debt.</li>
+                <li>Connect financial education with the local economy.</li>
+                <li>Encourage responsible habits among young people.</li>
+            </ul>
+
+            <h3>5. Development</h3>
+            <p>
+                Financial education helps people organize spending, set
+                priorities, and avoid unnecessary purchases.
+            </p>
+
+            <div class="cards-tematicos">
+                <div>
+                    <strong>For families</strong>
+                    <p>
+                        Managing housing, food, transportation, and education costs.
+                    </p>
+                </div>
+
+                <div>
+                    <strong>In agriculture</strong>
+                    <p>
+                        Planning for seeds, machinery, fuel, and production.
+                    </p>
+                </div>
+
+                <div>
+                    <strong>In commerce</strong>
+                    <p>
+                        Managing income, expenses, and investments.
+                    </p>
+                </div>
+
+                <div>
+                    <strong>For young people</strong>
+                    <p>
+                        Saving money, setting goals, and making mindful purchases.
+                    </p>
+                </div>
+            </div>
+
+            <h3>6. Related news</h3>
+            <p>
+                On May 27, 2026, the Paraná State News Agency reported that
+                Cooperativa Lar would invest <strong>R$ 90 million</strong> in a
+                poultry rearing facility in São José das Palmeiras.
+            </p>
+            <p>
+                The project is expected to create approximately
+                <strong>120 direct jobs</strong>, boost local businesses, and
+                increase employment opportunities.
+            </p>
+            <p>
+                This highlights the importance of helping people plan their
+                income and manage their money effectively.
+            </p>
+            <p>
+                <a href="https://www.parana.pr.gov.br/aen/Noticia/Com-apoio-do-Estado-Lar-investe-R-90-milhoes-em-unidade-em-Sao-Jose-das-Palmeiras"
+                   target="_blank" rel="noopener">
+                    Read the official news article
+                </a>
+            </p>
+
+            <h3>7. Proposed initiative</h3>
+            <p>
+                We propose the <strong>“Mindful Money”</strong> project, to be
+                developed in schools and throughout the community.
+            </p>
+            <ul>
+                <li>Workshops on financial organization.</li>
+                <li>Shopping and spending-control simulations.</li>
+                <li>Creating personal and household budgets.</li>
+                <li>Guidance on interest, credit, and debt.</li>
+                <li>Activities about mindful spending.</li>
+            </ul>
+
+            <h3>8. Expected results</h3>
+            <p>
+                Residents and students are expected to develop responsible
+                financial habits, better plan their expenses, and avoid
+                unnecessary debt.
+            </p>
+
+            <h3>9. Conclusion</h3>
+            <p>
+                Financial education is essential for a financially aware and
+                organized society. In São José das Palmeiras, it can help
+                families, farmers, and business owners manage their resources
+                and achieve their goals.
+            </p>
+
+            <h3>10. References</h3>
+            <ul>
+                <li>
+                    IBGE —
+                    <a href="https://cidades.ibge.gov.br/brasil/pr/sao-jose-das-palmeiras/panorama"
+                       target="_blank" rel="noopener">
+                        Cities and States
+                    </a>
+                </li>
+                <li>
+                    Paraná State News Agency, May 27, 2026.
+                </li>
+                <li>
+                    Central Bank of Brazil —
+                    <a href="https://www.bcb.gov.br/cidadaniafinanceira"
+                       target="_blank" rel="noopener">
+                        Financial Citizenship
+                    </a>
+                </li>
+                <li>
+                    CVM —
+                    <a href="https://www.gov.br/cvm/pt-br/educacao-financeira"
+                       target="_blank" rel="noopener">
+                        Financial Education
+                    </a>
+                </li>
+            </ul>
+        </article>
+    </main>
+
+    <footer>
+        <div class="container">
+            Group 10 — IFPR Integrative Project 2026
+        </div>
+    </footer>
+
+    <script>
+        const botaoTema = document.getElementById("botao-tema");
+        const raiz = document.documentElement;
+
+        function aplicarTema(tema) {
+            raiz.dataset.tema = tema;
+            botaoTema.textContent = tema === "escuro" ? "☀️" : "🌙";
+
+            botaoTema.setAttribute(
+                "aria-label",
+                tema === "escuro"
+                    ? "Enable light mode"
+                    : "Enable dark mode"
+            );
+        }
+
+        const temaSalvo = localStorage.getItem("tema-site");
+        aplicarTema(temaSalvo === "escuro" ? "escuro" : "claro");
+
+        botaoTema.addEventListener("click", () => {
+            const novoTema =
+                raiz.dataset.tema === "escuro" ? "claro" : "escuro";
+
+            aplicarTema(novoTema);
+            localStorage.setItem("tema-site", novoTema);
+        });
+    </script>
+</body>
+</html>
