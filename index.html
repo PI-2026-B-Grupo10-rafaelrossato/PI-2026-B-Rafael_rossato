@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -141,6 +140,39 @@
             text-align: center;
         }
 
+        .cronica {
+            background: var(--branco);
+        }
+
+        .texto-cronica {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 28px;
+            border: 1px solid var(--borda);
+            border-left: 4px solid var(--verde);
+            border-radius: 12px;
+            background: var(--fundo);
+        }
+
+        .autores-cronica {
+            margin-top: -16px;
+            color: var(--claro);
+            text-align: center;
+        }
+
+        .texto-cronica p {
+            margin: 0 0 16px;
+        }
+
+        .texto-cronica p:last-child {
+            margin-bottom: 0;
+        }
+
+        .moral-cronica {
+            color: var(--verde);
+            font-weight: bold;
+        }
+
         .cards {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
@@ -219,6 +251,10 @@
             .destaque {
                 padding: 65px 0;
             }
+
+            .texto-cronica {
+                padding: 20px;
+            }
         }
     </style>
 </head>
@@ -229,6 +265,7 @@
             <a href="#inicio">Grupo 10</a>
 
             <div class="links">
+                <a href="#cronica">Crônica</a>
                 <a href="#integrantes">Integrantes</a>
                 <a href="#tema">Tema</a>
             </div>
@@ -253,6 +290,39 @@
                 <a class="botao-principal" href="#integrantes">
                     Conhecer o grupo
                 </a>
+            </div>
+        </section>
+
+        <section class="cronica" id="cronica">
+            <div class="container">
+                <h2>Crônica: O dinheiro que desaparecia</h2>
+                <p class="autores-cronica">Integrantes: Rafael Rossato, Eduardo e Diego.</p>
+
+                <article class="texto-cronica">
+                    <p>Era uma tarde comum. João tinha acabado de receber sua mesada e já estava pensando em tudo o que poderia comprar. Passou em uma loja, comprou um lanche e depois resolveu entrar em outra para olhar algumas novidades.</p>
+
+                    <p>— É só um pouquinho, depois eu economizo — pensou ele.</p>
+
+                    <p>Alguns dias depois, João percebeu que seu dinheiro tinha acabado. Ficou surpreso, afinal, não lembrava de ter comprado nada tão caro.</p>
+
+                    <p>Na escola, comentou a situação com seus amigos.</p>
+
+                    <p>— Como você conseguiu gastar tudo tão rápido? — perguntou Pedro.</p>
+
+                    <p>— Nem eu sei! Foram só algumas comprinhas — respondeu João.</p>
+
+                    <p>Pedro explicou que costumava anotar seus gastos e separar uma parte do dinheiro para guardar.</p>
+
+                    <p>João achou aquilo interessante e decidiu tentar fazer o mesmo. Começou a anotar tudo o que comprava e percebeu que pequenas despesas, quando somadas, faziam uma grande diferença.</p>
+
+                    <p>Com o passar do tempo, aprendeu a pensar antes de comprar e a separar dinheiro para seus objetivos.</p>
+
+                    <p>No fim, João percebeu que o problema não era ganhar pouco ou deixar de comprar o que gostava, mas não saber organizar o próprio dinheiro.</p>
+
+                    <p>Às vezes, a gente só percebe o valor do dinheiro quando ele acaba. E talvez a melhor hora para aprender a cuidar dele seja antes disso.</p>
+
+                    <p class="moral-cronica">Moral da história: Educação financeira não significa deixar de aproveitar a vida, mas aprender a fazer escolhas melhores com o dinheiro.</p>
+                </article>
             </div>
         </section>
 
@@ -361,4 +431,3 @@
     </script>
 </body>
 </html>
-```
